@@ -41,19 +41,19 @@ v2rayN 是一款基于 .NET 框架开发的开源 Windows 图形化客户端。�
 
 一些代理机场往往会提供一个订阅地址，就可以使用订阅方式导入节点信息，点击软件主界面的订阅分组，点击订阅分组设置，如下图所示：
 
-![alt](url)
+![v2rayN 订阅分组](https://github.com/user-attachments/assets/cdb40a9b-2b7c-4725-994f-288ba3477112)
 
 在弹出的窗口中点击添加，如下图所示：
 
-![alt](url)
+![v2rayN 添加订阅分组](https://github.com/user-attachments/assets/b4fa56a6-6368-467c-b619-72fa8b243dc7)
 
 随后在弹窗的窗口中，输入别名，在可选地址(Url)部分粘贴订阅地址，点击添加，然后点击确定，如下图所示：
 
-![alt](url)
+![v2rayN 订阅分组设置](https://github.com/user-attachments/assets/c4c48c58-bdae-4951-8188-900b5312d985)
 
 添加完成后，点击软件主界面的订阅分组，然后点击更新全部订阅(不通过代理)即可成功使用订阅地址添加节点信息，如下图所示：
 
-![alt](url)
+![v2rayN 更新全部订阅](https://github.com/user-attachments/assets/e41f866e-0a7e-4ecf-9225-2ef6236d97f9)
 
 在添加完节点信息后，开启系统代理并选择路由模式，即可开始使用代理服务器上网了，如下面系统代理及路由模式章节所述。
 
@@ -61,13 +61,13 @@ v2rayN 是一款基于 .NET 框架开发的开源 Windows 图形化客户端。�
 
 在软件主界面选择任意节点，单击鼠标右键，在弹出的窗口中扎到设为活动服务器即可选择节点，如下图所示，然后开启系统代理即可，也可以选择任意节点，双击鼠标左键选择节点。
 
-![alt](url)
+![v2rayN 选择节点](https://github.com/user-attachments/assets/9de7fd7c-3487-4204-9983-7d637704b2b8)
 
 ### 系统代理
 
 按照上面的配置教程配置完服务器（节点）后，需要设置系统代理才能让浏览器支持科学上网功能，在任务栏右下角系统托盘找到软件的图标，在图标上单击鼠标右键，点击自动配置系统代理，此时软件的图标会标称红色，至此就可以开始使用了，打开 [Google](https://www.google.com/) 试试能不能访问吧。
 
-![alt](url)
+![v2rayN 自动配置系统代理](https://github.com/user-attachments/assets/730754c6-ca62-4799-bcc0-dcb6e05061be)
 
 ### 路由模式
 
@@ -79,7 +79,7 @@ v2rayN 是一款基于 .NET 框架开发的开源 Windows 图形化客户端。�
 
 根据不同的需求选择合适的路由模式，一般选择白名单模式。
 
-![alt](url)
+![v2rayN 路由模式](https://github.com/user-attachments/assets/2a73333f-1c24-4131-8de4-c7ca09829975)
 
 ## 更多推荐
 
