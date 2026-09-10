@@ -52,13 +52,13 @@ Sparkle是一款开箱即用的跨平台开源网络代理客户端。软件由�
 
 在获得节点订阅地址链接之后，点击界面左侧菜单【空白订阅】，在顶部输入框填入刚才复制的 URL 连接地址并点击导入即可，下载完成后点击对应的配置文件即可添加配置文件，如下图所示。
 
-![alt](url)
+![Sparkle 远程订阅地址添加配置文件](https://github.com/user-attachments/assets/1c2abced-5cb5-4bc9-8516-6ef91dfc4458)
 
 #### 成功导入配置文件
 
 无论是远程配置文件方式导入节点还是本地配置文件方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
 
-![alt](url)
+![Sparkle 成功导入配置文件](https://github.com/user-attachments/assets/0cfc879f-be42-4497-8482-a4a8837dfa66)
 
 #### 选择代理节点
 
@@ -72,13 +72,13 @@ Sparkle是一款开箱即用的跨平台开源网络代理客户端。软件由�
 
 然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示。
 
-![alt](url)
+![Sparkle 选择代理节点](https://github.com/user-attachments/assets/2edaa30c-55aa-48b3-971e-cbf640f85a1c)
 
 ### 启用代理
 
 启用系统代理，需要点击界面左侧菜单【系统代理】选项卡并开启开关即可，开启状态下按钮状态为蓝色，如下图所示为开启状态。
 
-![alt](url)
+![Sparkle 启用代理](https://github.com/user-attachments/assets/b4a46ea5-bb5b-4828-872d-5614d9f45ab0)
 
 ## 更多推荐
 
