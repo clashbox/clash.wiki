@@ -41,27 +41,29 @@ v2rayNG 是一款基于 Xray 核心的 Android 客户端。它以开源、纯净
 
 软件支持直接使用机场订阅链接来添加节点信息，如下图所示点击软件主界面左上角三道杠按钮，在弹出窗口进入系统设置界面，然后点击订阅设置，如下图所示。
 
-![alt](url)
+![v2rayNG 系统设置界面订阅分组设置](https://github.com/user-attachments/assets/dda03fc6-9a28-4503-ac2f-8ed13a0b8fd4)
 
 在弹出的订阅设置主界面，点击右上角的 ➕ 号按钮即可出现添加订阅界面，在备注处输入自己能区分这个订阅节点的内容，然后在地址(url)处输入订阅地址，最后点击右上角的 ✔ 按钮，即可添加订阅地址，如下图所示。
 
-![alt](url)
+![v2rayNG 订阅分组设置添加订阅配置文件](https://github.com/user-attachments/assets/5fada8dc-5b97-4d38-92c2-cec3e7751c5d)
 
 最后也是最重要的一步，返回到软件主界面，然后点击最右上角的三束点按钮，在弹出界面选择更新订阅，如下图所示。
 
-![alt](url)
+![v2rayNG 订阅设置更新订阅](https://github.com/user-attachments/assets/7c1175d6-1181-4494-a1b1-12949754284f)
 
 至此，通过订阅地址方式添加代理服务器就成功了，如果是通过订阅地址添加的节点服务器，会在当前节点的列表右上角显示刚才添加订阅设置时候输入的备注，如下图所示。
 
-![alt](url)
+![v2rayNG 订阅设置更新订阅成功](https://github.com/user-attachments/assets/93b37ba9-e6e9-4fb6-87ea-9dfca4d5700f)
 
 ### 启动代理服务器
 
 点击软件主界面右小角的 V 字图标启动代理，首次配置会提示是否创建代理，即软件界面中的网络链接请求，点击确定启动，如下图所示。
 
+![v2rayNG 启动代理服务器](https://github.com/user-attachments/assets/1dd0e421-ed64-4995-9fb2-7f5980d78f51)
+
 启动成功后，主界面右下角的软件图标会变色代表启动成功，如下图所示。
 
-![alt](url)
+![v2rayNG 启动成功](https://github.com/user-attachments/assets/a9705e8d-6737-4d7b-9377-204f03a2c6a7)
 
 ### 切换代理服务器
 
