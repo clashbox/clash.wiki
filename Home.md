@@ -1,4 +1,4 @@
-# Clash Meta 手机壳怎么选（含 Clash for Android 迁法）
+# Clash Meta 手机客户端怎么选（含 Clash for Android 迁法）
 
 电脑可以慢慢挑 UI；手机不行——后台被杀、VPN 权限弹窗、运营商对 UDP 不友好，都会让你怀疑人生。本页默认场景是：**安卓（或鸿蒙走安卓兼容）每天都要用**，电脑只是顺便同步订阅。
 
