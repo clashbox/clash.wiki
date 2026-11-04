@@ -1,124 +1,69 @@
-# Clash Mi 下载资源中文官网分享(2026最新)
+# Clash Mi（安卓向）
 
-<img alt="Clash Mi 下载资源中文官网分享" src="https://github.com/user-attachments/assets/2d1d3a31-72b1-4730-aaee-de81fe764fe9" />
+<img alt="Clash Mi" src="https://github.com/user-attachments/assets/2d1d3a31-72b1-4730-aaee-de81fe764fe9" />
 
-## 软件简介
+## 聊聊
 
-Clash Mi 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源、全平台代理客户端。它不仅继承了 Clash 强大的规则分流功能，更通过现代化的前端架构，实现了在 iOS、Android、Windows、macOS 甚至 Apple TV 上的高度一致性体验。其核心理念是简单、强大且全能，完美兼容多种主流订阅格式。
+需要 **iOS** 时再看 **Clash Mi**。电脑已经装了 Clash Verge Rev 的，手机用它贴同一条订阅很常见。
 
-## 软件界面
-
-![Clash Mi 主界面](https://github.com/user-attachments/assets/0e7d74c4-a178-4a2f-97fd-a76846cb9684)
-
-## 官网下载
+## 去哪下
 
 - [Clash Mi GitHub 下载](https://github.com/KaringX/clashmi/releases)
 - [Clash Mi 官网下载](https://clash-mi.org/clash-mi-download/)
-
-## 订阅节点
-
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clashbox-github.affout.com/yangfanyun/)
-
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clashbox-github.affout.com/jfcloud/)
-
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clashbox-github.affout.com/dageyun/)
-
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clashbox-github.affout.com/totorocloud/)
-
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clashbox-github.affout.com/fatcatcloud/)
-
-## 订阅设置
-
-### 添加配置文件
-
-添加配置文件一般有如下三种方式：
-
-- 远程订阅地址
-- 扫描二维码
-- 本地配置文件
-
-一般情况下，远程订阅地址（URL导入）及本地配置文件（本地文件拖拽导入）都由机场节点服务商提供。
-
-#### 远程订阅地址
-
-远程订阅地址即通过 URL 链接导入，一般的服务商都会直接提供Clash节点地址，直接复制服务商提供的节点订阅地址即可。
-
-点击界面我的配置旁边的➕图标，如下图所示。
-
-![Clash Mi 我的配置](https://github.com/user-attachments/assets/e15253e3-d830-4622-a035-9d22a5ebe50a)
-
-在弹出的窗口选择添加配置链接选项，如下图所示。
-
-![Clash Mi 添加配置链接](https://github.com/user-attachments/assets/26160936-ffed-4ddf-81a9-df9143762e19)
-
-在配置链接/内容处输入刚才复制的 URL 连接地址，备注处随便输入一个好记的名字即可，如下图所示。
-
-![Clash Mi 添加配置链接编辑](https://github.com/user-attachments/assets/e6b6863a-b593-47d5-8eb9-95421d62bed8)
-
-#### 成功导入配置文件
-
-无论是远程配置文件方式导入节点，还是通过扫描二维码导入节点及本地配置文件方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
-
-![Clash Mi 成功导入配置文件](https://github.com/user-attachments/assets/13ab69d6-3684-45de-864b-decf40e1cc0a)
-
-### 启用代理
-
-点击主界面最右上角的按钮开启系统代理，如下图所示。
-
-![Clash Mi 开启系统代理](https://github.com/user-attachments/assets/85456b0c-0222-46df-a797-aec5cb9e3e9d)
-
-#### 选择代理节点
-
-在开启系统代理后，系统代理的规则处处默认保持规则即可，代理模式主要有以下三种：
-
-- 规则：所有请求根据配置文件规则进行分流
-- 全局：所有请求直接发往代理服务器
-- 直连：所有请求直接发往目的地，即不使用代理
-
-全局模式可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则模式的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择规则即可。
-
-在主界面代理选项处选择代理节点，如下图所示。
-
-![Clash Mi 代理](https://github.com/user-attachments/assets/fe2e6302-c236-4f79-bbe4-cc397ff08e67)
-
-随后在弹出的窗口选择合适的代理即可，如下图所示。
-
-![Clash Mi 选择代理节点](https://github.com/user-attachments/assets/29995a72-8319-4776-9cf7-8a8ccaf48e62)
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clashbox/clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clashbox/clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clashbox/clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clashbox/clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clashbox/clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clashbox/clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clashbox/clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clashbox/clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clashbox/clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clashbox/clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clashbox/clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clashbox/clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clashbox/clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clashbox/clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clashbox/clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clashbox/clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clashbox/clash/wiki/V2rayU) |
-
-## 参考资源
-
 - [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clashbox)
 
-*Clash Mi 下载资源中文官网分享*
+## 瞅一眼界面
+
+![Clash Mi](https://github.com/user-attachments/assets/0e7d74c4-a178-4a2f-97fd-a76846cb9684)
+
+## 使用时注意
+
+第一次会要 VPN 权限，给就行。规则模式够日常用。
+
+## 设置过程
+
+![Clash Mi 1](https://github.com/user-attachments/assets/e15253e3-d830-4622-a035-9d22a5ebe50a)
+
+![Clash Mi 2](https://github.com/user-attachments/assets/26160936-ffed-4ddf-81a9-df9143762e19)
+
+![Clash Mi 3](https://github.com/user-attachments/assets/e6b6863a-b593-47d5-8eb9-95421d62bed8)
+
+![Clash Mi 4](https://github.com/user-attachments/assets/13ab69d6-3684-45de-864b-decf40e1cc0a)
+
+![Clash Mi 5](https://github.com/user-attachments/assets/85456b0c-0222-46df-a797-aec5cb9e3e9d)
+
+![Clash Mi 6](https://github.com/user-attachments/assets/fe2e6302-c236-4f79-bbe4-cc397ff08e67)
+
+![Clash Mi 7](https://github.com/user-attachments/assets/29995a72-8319-4776-9cf7-8a8ccaf48e62)
+
+## 几个常见机场入口
+
+**扬帆云**  
+年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。  
+[去看看](https://clashbox-github.affout.com/yangfanyun/)
+
+**疾风云**  
+年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。  
+[去看看](https://clashbox-github.affout.com/jfcloud/)
+
+**大哥云**  
+年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。  
+[去看看](https://clashbox-github.affout.com/dageyun/)
+
+**龙猫云**  
+年付低至15元/月。高品质IPLC专线加密隧道，解锁流媒体及ChatGPT等各类AI。  
+[去看看](https://clashbox-github.affout.com/totorocloud/)
+
+**肥猫云**  
+年付低至6元/月。全专线中转隧道，大带宽不限设备数。高峰时段流媒体4K秒开。  
+[去看看](https://clashbox-github.affout.com/fatcatcloud/)
+
+## 另外几页
+
+- [Clash Meta for Android](https://github.com/clashbox/clash/wiki/Clash-Meta-For-Android)
+- [Clash Verge Rev](https://github.com/clashbox/clash/wiki/Clash-Verge-Rev)
+- [FlClash](https://github.com/clashbox/clash/wiki/FlClash)
+
+## 官网
+
+- [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clashbox)
